@@ -3,7 +3,7 @@
 # Artifact for PLDI '16 paper #274: SDNRacer: Concurrency Analysis for Software-Defined Networks
 
 
-Downloads: the [artifact VM](http://people.ee.ethz.ch/~eahmed/pldi/sdnracer-vm-20150215-1000.ova), the [paper](http://people.ee.ethz.ch/~eahmed/pldi/pldi16-paper274.pdf).
+Downloads: the [artifact VM](http://people.ee.ethz.ch/~eahmed/pldi/sdnracer-vm-20150215-1000.ova), the [paper](http://sdnracer.ethz.ch/files/pldi16.pdf).
 
 Note: The tool is now called SDNRacer.
 ___
