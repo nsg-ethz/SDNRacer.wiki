@@ -60,8 +60,21 @@ ant
 ```
 
 ## Running BigBug (single)
+Generally, to run BigBug, one can use the same steps as for SDNRacer. The following example simulates Floodlight Load Balancer on StarTopology for 200 steps. For other configurations use an appropriate configuration file from the 'config' folder or create a new one. The path to the simulation file has to be modified for other configurations when running BigBug.
+
 Simulation
 
+```
+cd ~/bigbug/SDNRacer
+./simulator.py -L logging.cfg -c config/test_floodlight_loadbalancer_200.py
+```
+
+BigBug
+
+```
+cd ~/bigbug/SDNRacer
+./sts/happensbefore/reduce/reduce.py results/floodlight_loadbalancer-StarTopology4-steps200/hb.json
+```
 
 
 ## Running BigBug (batch)
