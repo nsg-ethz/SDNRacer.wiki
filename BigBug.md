@@ -46,8 +46,9 @@ git checkout hb
 ant
 ```
 
-Floodlight controller (fixed Load Balancer module)
-There is no separate module available. Use the following commands to copy floodlight and replace two files.
+Fixed Load Balancer module Floodlight
+
+Note, that there is no separate module available. Use the following commands to copy floodlight and replace two files to use Floodlight with the fixed module.
 
 ```
 cd ~/bigbug
