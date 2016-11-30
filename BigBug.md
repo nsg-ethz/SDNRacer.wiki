@@ -59,7 +59,12 @@ cd floodlight_fixed
 ant
 ```
 
-## Running BigBug
+## Running BigBug (single)
+Simulation
+
+
+
+## Running BigBug (batch)
 Use the script "batch_simulate_only.sh" followed by "batch_cluster_only.sh" to run the simulations for all applications used in the evaluation for 200 steps on single topology and then run BigBug on each of them. Each configuration will be ran once. For more repetitions of each configuration, different simulation lengths or other topologies, modify the script "batch_simulate_only.sh".
 
 Simulation (~5 minutes)
